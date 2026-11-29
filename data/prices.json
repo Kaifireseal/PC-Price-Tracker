@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:50:43.501574+00:00",
+  "generated_at": "2026-11-29T01:22:53.828159+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -25,7 +25,7 @@
         },
         {
           "retailer": "MSY",
-          "price": 189.0,
+          "price": 177.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
           "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
           "stock_status": "in_stock",
@@ -38,7 +38,7 @@
       "part_key": "AMD Ryzen 5 5500GT",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 189.0,
+      "best_price": 177.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
       "best_title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
@@ -48,7 +48,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 189.0,
+          "price": 177.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
           "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
           "stock_status": "in_stock",
@@ -70,7 +70,7 @@
       "part_key": "AMD Ryzen 5 5600",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 179.0,
+      "best_price": 168.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
       "best_title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
@@ -80,7 +80,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 179.0,
+          "price": 168.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
           "title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
           "stock_status": "in_stock",
@@ -166,7 +166,7 @@
       "part_key": "AMD Ryzen 7 5800X3D",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 539.0,
+      "best_price": 537.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-7-5800x3d-8-core-am4-4-5ghz-cpu-processor-100-100000651pof-94714",
       "best_title": "AMD Ryzen 7 5800X3D 8 Core AM4 4.5GHz CPU Processor (100-100000651POF)",
@@ -176,7 +176,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 539.0,
+          "price": 537.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-7-5800x3d-8-core-am4-4-5ghz-cpu-processor-100-100000651pof-94714",
           "title": "AMD Ryzen 7 5800X3D 8 Core AM4 4.5GHz CPU Processor (100-100000651POF)",
           "stock_status": "in_stock",
@@ -244,31 +244,31 @@
       "part_key": "AMD Ryzen 5 7600",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 299.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/657118/amd-ryzen-5-7600-6-core-12-thread-up-to-52ghz-am5-with-wraith-stealth-cooler",
-      "best_title": "AMD Ryzen 5 7600 6 Core 12 Thread Up To 5.2GHz AM5 - With Wraith Stealth Cooler",
+      "best_price": 283.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
+      "best_title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202301/thumb_img/AMD-CPU-AMD-Ryzen-5-7600-6-Core-AM5-5-2GHz-CPU-Processor-with-Wraith-Stealth-Cooler-9.jpg",
       "offers": [
         {
-          "retailer": "PLE Computers",
-          "price": 299.0,
-          "url": "https://www.ple.com.au/products/657118/amd-ryzen-5-7600-6-core-12-thread-up-to-52ghz-am5-with-wraith-stealth-cooler",
-          "title": "AMD Ryzen 5 7600 6 Core 12 Thread Up To 5.2GHz AM5 - With Wraith Stealth Cooler",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": null
-        },
-        {
           "retailer": "MSY",
-          "price": 315.0,
+          "price": 283.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
           "title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://assets.msy.com.au/newsite/images/202301/thumb_img/AMD-CPU-AMD-Ryzen-5-7600-6-Core-AM5-5-2GHz-CPU-Processor-with-Wraith-Stealth-Cooler-9.jpg"
+        },
+        {
+          "retailer": "PLE Computers",
+          "price": 299.0,
+          "url": "https://www.ple.com.au/products/657118/amd-ryzen-5-7600-6-core-12-thread-up-to-52ghz-am5-with-wraith-stealth-cooler",
+          "title": "AMD Ryzen 5 7600 6 Core 12 Thread Up To 5.2GHz AM5 - With Wraith Stealth Cooler",
+          "stock_status": "unknown",
+          "stock_qty": null,
+          "image_url": null
         }
       ]
     },
@@ -299,14 +299,23 @@
       "part_key": "AMD Ryzen 5 9600",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 346.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/667598/amd-ryzen-5-9600x-6-core-12-thread-up-to-54ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 5 9600X 6 Core 12 Thread Up To 5.4GHz AM5 - No HSF Retail Box",
+      "best_price": 328.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-9600-6-core-am5-3-8ghz-cpu-processor-100-100000718box-83117",
+      "best_title": "AMD Ryzen 5 9600 6 Core AM5 3.8GHz CPU Processor (100-100000718BOX)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 83117,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202505/thumb_img/AMD-CPU-AMD-Ryzen-5-9600-6-Core-AM5-3-8GHz-CPU-Processor-100-100000718BOX-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 328.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600-6-core-am5-3-8ghz-cpu-processor-100-100000718box-83117",
+          "title": "AMD Ryzen 5 9600 6 Core AM5 3.8GHz CPU Processor (100-100000718BOX)",
+          "stock_status": "in_stock",
+          "stock_qty": 83117,
+          "image_url": "https://assets.msy.com.au/newsite/images/202505/thumb_img/AMD-CPU-AMD-Ryzen-5-9600-6-Core-AM5-3-8GHz-CPU-Processor-100-100000718BOX-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 346.0,
@@ -315,15 +324,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 349.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600-6-core-am5-3-8ghz-cpu-processor-100-100000718box-83117",
-          "title": "AMD Ryzen 5 9600 6 Core AM5 3.8GHz CPU Processor (100-100000718BOX)",
-          "stock_status": "in_stock",
-          "stock_qty": 83117,
-          "image_url": "https://assets.msy.com.au/newsite/images/202505/thumb_img/AMD-CPU-AMD-Ryzen-5-9600-6-Core-AM5-3-8GHz-CPU-Processor-100-100000718BOX-1.jpg"
         }
       ]
     },
@@ -331,14 +331,23 @@
       "part_key": "AMD Ryzen 5 9600X",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 346.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/667598/amd-ryzen-5-9600x-6-core-12-thread-up-to-54ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 5 9600X 6 Core 12 Thread Up To 5.4GHz AM5 - No HSF Retail Box",
+      "best_price": 345.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
+      "best_title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 78588,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 345.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
+          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 78588,
+          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 346.0,
@@ -347,15 +356,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 349.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
-          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 78588,
-          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
         }
       ]
     },
@@ -395,7 +395,7 @@
       "part_key": "AMD Ryzen 7 7800X3D",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 569.0,
+      "best_price": 528.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
       "best_title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
@@ -405,7 +405,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 569.0,
+          "price": 528.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
           "title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
           "stock_status": "in_stock",
@@ -482,14 +482,23 @@
       "part_key": "AMD Ryzen 9 9900X3D",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 884.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/673965/amd-ryzen-9-9900x3d-12-core-24-thread-up-to-55ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 9 9900X3D 12 Core 24 Thread Up To 5.5GHz AM5 - No HSF Retail Box",
+      "best_price": 848.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
+      "best_title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 82018,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 848.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
+          "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 82018,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 884.0,
@@ -498,15 +507,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 899.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
-          "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 82018,
-          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg"
         }
       ]
     },
@@ -514,14 +514,23 @@
       "part_key": "AMD Ryzen 9 9950X",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 889.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/667601/amd-ryzen-9-9950x-16-core-32-thread-up-to-57ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 9 9950X 16 Core 32 Thread Up To 5.7GHz AM5 - No HSF Retail Box",
-      "best_stock_status": "in_stock",
+      "best_price": 887.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
+      "best_title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
+      "best_stock_status": "unknown",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 887.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
+          "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
+          "stock_status": "unknown",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 889.0,
@@ -530,15 +539,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 929.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
-          "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-          "stock_status": "unknown",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg"
         }
       ]
     },
@@ -565,7 +565,7 @@
         },
         {
           "retailer": "MSY",
-          "price": 1389.0,
+          "price": 1378.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
           "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
           "stock_status": "in_stock",
@@ -578,14 +578,23 @@
       "part_key": "AMD Ryzen 9 9950X3D2",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 1379.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/683663/amd-ryzen-9-9950x3d2-dual-edition-16-core-32-thread-up-to-56ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 9 9950X3D2 Dual Edition 16 Core 32 Thread Up to 5.6GHz AM5 - No HSF Retail Box",
+      "best_price": 1378.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
+      "best_title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 93636,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 1378.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
+          "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 93636,
+          "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 1379.0,
@@ -594,15 +603,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 1389.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
-          "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 93636,
-          "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
         }
       ]
     },
@@ -656,7 +656,7 @@
       "part_key": "Intel Core i5-14400F",
       "category": "CPU",
       "subcategory": "LGA1700",
-      "best_price": 245.0,
+      "best_price": 243.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/intel-core-i5-14400f-10-core-4-70-ghz-lga-1700-boxed-cpu-processor-bx8071514400f-75272",
       "best_title": "Intel Core i5-14400F 10 Core 4.70 GHz LGA 1700 Boxed CPU Processor (BX8071514400F)",
@@ -666,7 +666,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 245.0,
+          "price": 243.0,
           "url": "https://www.msy.com.au/product/intel-core-i5-14400f-10-core-4-70-ghz-lga-1700-boxed-cpu-processor-bx8071514400f-75272",
           "title": "Intel Core i5-14400F 10 Core 4.70 GHz LGA 1700 Boxed CPU Processor (BX8071514400F)",
           "stock_status": "in_stock",
@@ -910,20 +910,20 @@
       "subcategory": "Micro ATX",
       "best_price": 59.0,
       "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
-      "best_title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
+      "best_url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
+      "best_title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": 82471,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg",
+      "best_stock_qty": 82472,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg",
       "offers": [
         {
           "retailer": "MSY",
           "price": 59.0,
-          "url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
-          "title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
+          "url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
+          "title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
           "stock_status": "in_stock",
-          "stock_qty": 82471,
-          "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg"
+          "stock_qty": 82472,
+          "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg"
         }
       ]
     },
@@ -1092,7 +1092,7 @@
         },
         {
           "retailer": "MSY",
-          "price": 899.0,
+          "price": 799.0,
           "url": "https://www.msy.com.au/product/asus-dual-geforce-rtx-5060-ti-o8g-graphics-card-dual-rtx5060ti-o8g-82678",
           "title": "Asus Dual GeForce RTX 5060 Ti O8G Graphics Card (DUAL-RTX5060TI-O8G)",
           "stock_status": "in_stock",
@@ -1324,7 +1324,7 @@
           "price": 1529.0,
           "url": "https://www.ple.com.au/products/673937/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
           "title": "SAPPHIRE PULSE Radeon RX 9070 XT 16GB GDDR6",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1389,7 +1389,7 @@
       "part_key": "Gigabyte Radeon RX 9070 GRE",
       "category": "GPU",
       "subcategory": "RX 9000-series",
-      "best_price": 899.0,
+      "best_price": 839.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
       "best_title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
@@ -1399,7 +1399,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 899.0,
+          "price": 839.0,
           "url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
           "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
           "stock_status": "in_stock",
@@ -1434,7 +1434,7 @@
           "price": 1529.0,
           "url": "https://www.ple.com.au/products/673937/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
           "title": "SAPPHIRE PULSE Radeon RX 9070 XT 16GB GDDR6",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1749,15 +1749,6 @@
           "stock_status": "in_stock",
           "stock_qty": 72896,
           "image_url": "https://assets.msy.com.au/newsite/images/202309/thumb_img/Power-Supply-PSU-ASUS-750W-TUF-Gaming-80-Gold-Rated-Power-Supply-6.jpg"
-        },
-        {
-          "retailer": "PLE Computers",
-          "price": 159.0,
-          "url": "https://www.ple.com.au/products/681912/asus-tuf-gaming-evo-750w-gold-modular-psu",
-          "title": "ASUS TUF Gaming EVO 750W Gold Modular PSU",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
       ]
     },
@@ -2354,7 +2345,7 @@
       "subcategory": "AM4",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
-      "price": 189.0,
+      "price": 177.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2428,7 +2419,7 @@
       "subcategory": "AM4",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
-      "price": 189.0,
+      "price": 177.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2466,7 +2457,7 @@
       "subcategory": "AM4",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
-      "price": 179.0,
+      "price": 168.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2580,7 +2571,7 @@
       "subcategory": "AM4",
       "retailer": "MSY",
       "title": "AMD Ryzen 7 5800X3D 8 Core AM4 4.5GHz CPU Processor (100-100000651POF)",
-      "price": 539.0,
+      "price": 537.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-7-5800x3d-8-core-am4-4-5ghz-cpu-processor-100-100000651pof-94714",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2680,7 +2671,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
-      "price": 315.0,
+      "price": 283.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2696,7 +2687,7 @@
       "price": 299.0,
       "url": "https://www.ple.com.au/products/657118/amd-ryzen-5-7600-6-core-12-thread-up-to-52ghz-am5-with-wraith-stealth-cooler",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": null
     },
@@ -2743,7 +2734,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 9600 6 Core AM5 3.8GHz CPU Processor (100-100000718BOX)",
-      "price": 349.0,
+      "price": 328.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-9600-6-core-am5-3-8ghz-cpu-processor-100-100000718box-83117",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2781,7 +2772,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-      "price": 349.0,
+      "price": 345.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2857,7 +2848,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
-      "price": 569.0,
+      "price": 528.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2970,7 +2961,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
-      "price": 899.0,
+      "price": 848.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3008,7 +2999,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-      "price": 929.0,
+      "price": 887.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
       "status": "OK",
       "stock_status": "unknown",
@@ -3034,7 +3025,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
-      "price": 1389.0,
+      "price": 1378.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3060,7 +3051,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
-      "price": 1389.0,
+      "price": 1378.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3136,7 +3127,7 @@
       "subcategory": "LGA1700",
       "retailer": "MSY",
       "title": "Intel Core i5-14400F 10 Core 4.70 GHz LGA 1700 Boxed CPU Processor (BX8071514400F)",
-      "price": 245.0,
+      "price": 243.0,
       "url": "https://www.msy.com.au/product/intel-core-i5-14400f-10-core-4-70-ghz-lga-1700-boxed-cpu-processor-bx8071514400f-75272",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3520,7 +3511,7 @@
       "subcategory": "RTX 50-series",
       "retailer": "MSY",
       "title": "Asus Dual GeForce RTX 5060 Ti O8G Graphics Card (DUAL-RTX5060TI-O8G)",
-      "price": 899.0,
+      "price": 799.0,
       "url": "https://www.msy.com.au/product/asus-dual-geforce-rtx-5060-ti-o8g-graphics-card-dual-rtx5060ti-o8g-82678",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3910,7 +3901,7 @@
       "price": 1529.0,
       "url": "https://www.ple.com.au/products/673937/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -3920,7 +3911,7 @@
       "subcategory": "RX 9000-series",
       "retailer": "MSY",
       "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
-      "price": 899.0,
+      "price": 839.0,
       "url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
       "status": "OK",
       "stock_status": "in_stock",
@@ -4011,7 +4002,7 @@
       "price": 1529.0,
       "url": "https://www.ple.com.au/products/673937/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -5744,13 +5735,12 @@
       "category": "PSU",
       "subcategory": "750W",
       "retailer": "PLE Computers",
-      "title": "ASUS TUF Gaming EVO 750W Gold Modular PSU",
-      "price": 159.0,
-      "url": "https://www.ple.com.au/products/681912/asus-tuf-gaming-evo-750w-gold-modular-psu",
-      "status": "OK",
-      "stock_status": "in_stock",
-      "stock_qty": null,
-      "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "Seasonic Focus GX-850 850W Gold ATX PSU",
@@ -6213,13 +6203,13 @@
       "category": "Case",
       "subcategory": "Micro ATX",
       "retailer": "MSY",
-      "title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
+      "title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
       "price": 59.0,
-      "url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
+      "url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": 82471,
-      "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg"
+      "stock_qty": 82472,
+      "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg"
     },
     {
       "part_key": "Okinos AQUA UNO Micro-ATX Case",
