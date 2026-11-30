@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:22:53.828159+00:00",
+  "generated_at": "2026-11-30T02:10:44.398085+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -10,7 +10,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/687958/amd-ryzen-5-5500f-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
       "best_title": "AMD Ryzen 5 5500F 6 Core 12 Thread Up To 4.4GHz AM4 - With Wraith Stealth Cooler",
-      "best_stock_status": "unknown",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202402/thumb_img/AMD-CPU-AMD-Ryzen-5-5500GT-6-Core-AM4-4-40GHz-CPU-Processor-3.jpg",
       "offers": [
@@ -19,7 +19,7 @@
           "price": 149.0,
           "url": "https://www.ple.com.au/products/687958/amd-ryzen-5-5500f-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
           "title": "AMD Ryzen 5 5500F 6 Core 12 Thread Up To 4.4GHz AM4 - With Wraith Stealth Cooler",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
         },
@@ -225,7 +225,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/680371/amd-ryzen-5-7500x3d-6-core-12-thread-up-to-45ghz-am5-no-hsf-retail-box",
       "best_title": "AMD Ryzen 5 7500X3D 6 Core 12 Thread Up To 4.5GHz AM5 - No HSF Retail Box",
-      "best_stock_status": "unknown",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": null,
       "offers": [
@@ -234,7 +234,7 @@
           "price": 399.0,
           "url": "https://www.ple.com.au/products/680371/amd-ryzen-5-7500x3d-6-core-12-thread-up-to-45ghz-am5-no-hsf-retail-box",
           "title": "AMD Ryzen 5 7500X3D 6 Core 12 Thread Up To 4.5GHz AM5 - No HSF Retail Box",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
         }
@@ -827,29 +827,6 @@
       ]
     },
     {
-      "part_key": "Lian Li Vector V100R Mini Compact Case",
-      "category": "Case",
-      "subcategory": "Full Tower",
-      "best_price": 105.0,
-      "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/lian-li-vector-v100r-mini-compact-matx-case-black-with-120mm-fans-pc-v100rmix-91863",
-      "best_title": "Lian Li Vector V100R Mini Compact mATX Case - Black with 120mm Fans (PC-V100RMIX)",
-      "best_stock_status": "in_stock",
-      "best_stock_qty": 91863,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Lian-Li-Cases-Lian-Li-Vector-V100R-Mini-Compact-mATX-Case-Black-with-120mm-Fans-V100RMIX-7.jpg",
-      "offers": [
-        {
-          "retailer": "MSY",
-          "price": 105.0,
-          "url": "https://www.msy.com.au/product/lian-li-vector-v100r-mini-compact-matx-case-black-with-120mm-fans-pc-v100rmix-91863",
-          "title": "Lian Li Vector V100R Mini Compact mATX Case - Black with 120mm Fans (PC-V100RMIX)",
-          "stock_status": "in_stock",
-          "stock_qty": 91863,
-          "image_url": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Lian-Li-Cases-Lian-Li-Vector-V100R-Mini-Compact-mATX-Case-Black-with-120mm-Fans-V100RMIX-7.jpg"
-        }
-      ]
-    },
-    {
       "part_key": "Lian Li Vision Compact Mid-Tower Case",
       "category": "Case",
       "subcategory": "Full Tower",
@@ -910,20 +887,20 @@
       "subcategory": "Micro ATX",
       "best_price": 59.0,
       "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
-      "best_title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
+      "best_url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
+      "best_title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": 82472,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg",
+      "best_stock_qty": 82471,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg",
       "offers": [
         {
           "retailer": "MSY",
           "price": 59.0,
-          "url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
-          "title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
+          "url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
+          "title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
           "stock_status": "in_stock",
-          "stock_qty": 82472,
-          "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg"
+          "stock_qty": 82471,
+          "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg"
         }
       ]
     },
@@ -1092,7 +1069,7 @@
         },
         {
           "retailer": "MSY",
-          "price": 799.0,
+          "price": 899.0,
           "url": "https://www.msy.com.au/product/asus-dual-geforce-rtx-5060-ti-o8g-graphics-card-dual-rtx5060ti-o8g-82678",
           "title": "Asus Dual GeForce RTX 5060 Ti O8G Graphics Card (DUAL-RTX5060TI-O8G)",
           "stock_status": "in_stock",
@@ -1211,9 +1188,9 @@
         },
         {
           "retailer": "PLE Computers",
-          "price": 16999.0,
-          "url": "https://www.ple.com.au/products/672364/gigabyte-geforce-rtx-5090-aorus-master-32gb-gddr7",
-          "title": "Gigabyte GeForce RTX 5090 Aorus Master 32GB GDDR7",
+          "price": 14999.0,
+          "url": "https://www.ple.com.au/products/672771/pny-geforce-rtx-5090-triple-fan-oc-32gb-gddr7",
+          "title": "PNY GeForce RTX 5090 Triple Fan OC 32GB GDDR7",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
@@ -1247,21 +1224,21 @@
       "part_key": "AMD Radeon RX 9060 XT",
       "category": "GPU",
       "subcategory": "RX 9000-series",
-      "best_price": 779.0,
+      "best_price": 789.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/asus-dual-radeon-rx-9060-xt-16g-graphics-card-dual-rx9060xt-16g-90401",
       "best_title": "Asus Dual Radeon RX 9060 XT 16G Graphics Card (DUAL-RX9060XT-16G)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 90401,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Asus-Dual-Radeon-RX-9060-XT-16G-Graphics-Card-DUAL-RX9060XT-16G-9.jpg",
       "offers": [
         {
           "retailer": "MSY",
-          "price": 779.0,
+          "price": 789.0,
           "url": "https://www.msy.com.au/product/asus-dual-radeon-rx-9060-xt-16g-graphics-card-dual-rx9060xt-16g-90401",
           "title": "Asus Dual Radeon RX 9060 XT 16G Graphics Card (DUAL-RX9060XT-16G)",
           "stock_status": "in_stock",
-          "stock_qty": null,
+          "stock_qty": 90401,
           "image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Asus-Dual-Radeon-RX-9060-XT-16G-Graphics-Card-DUAL-RX9060XT-16G-9.jpg"
         },
         {
@@ -1270,29 +1247,6 @@
           "url": "https://www.ple.com.au/products/683131/asus-radeon-rx-9060-xt-dual-16gb-gddr6",
           "title": "ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
           "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
-        }
-      ]
-    },
-    {
-      "part_key": "AMD Radeon RX 9070",
-      "category": "GPU",
-      "subcategory": "RX 9000-series",
-      "best_price": 1099.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-      "best_title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-      "best_stock_status": "unknown",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104",
-      "offers": [
-        {
-          "retailer": "PLE Computers",
-          "price": 1099.0,
-          "url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-          "title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1363,33 +1317,10 @@
       ]
     },
     {
-      "part_key": "Gigabyte Gaming RX 9070",
-      "category": "GPU",
-      "subcategory": "RX 9000-series",
-      "best_price": 1099.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-      "best_title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-      "best_stock_status": "unknown",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104",
-      "offers": [
-        {
-          "retailer": "PLE Computers",
-          "price": 1099.0,
-          "url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-          "title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-          "stock_status": "unknown",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
-        }
-      ]
-    },
-    {
       "part_key": "Gigabyte Radeon RX 9070 GRE",
       "category": "GPU",
       "subcategory": "RX 9000-series",
-      "best_price": 839.0,
+      "best_price": 899.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
       "best_title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
@@ -1399,12 +1330,21 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 839.0,
+          "price": 899.0,
           "url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
           "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
           "stock_status": "in_stock",
           "stock_qty": 94447,
           "image_url": "https://assets.msy.com.au/newsite/images/202606/thumb_img/Gigabyte-Radeon-RX-9070-GRE-Gaming-OC-12G-Graphics-Card-GV-R907GREGAMING-OC-12GD-10.jpg"
+        },
+        {
+          "retailer": "PLE Computers",
+          "price": 949.0,
+          "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
+          "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12GB GDDR6",
+          "stock_status": "unknown",
+          "stock_qty": null,
+          "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
       ]
     },
@@ -1561,6 +1501,15 @@
           "stock_status": "in_stock",
           "stock_qty": 82893,
           "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/AMD-AM5-MSI-B850-GAMING-PLUS-WIFI-AM5-ATX-Motherboard-B850-GAMING-PLUS-WIFI-5.jpg"
+        },
+        {
+          "retailer": "PLE Computers",
+          "price": 369.0,
+          "url": "https://www.ple.com.au/products/679545/msi-b850-gaming-plus-wifi-pz-am5-atx-desktop-motherboard",
+          "title": "MSI B850 Gaming Plus WiFi PZ AM5 ATX Desktop Motherboard",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
         }
       ]
     },
@@ -1568,7 +1517,7 @@
       "part_key": "MSI MAG B650 Tomahawk WiFi",
       "category": "Motherboard",
       "subcategory": "AM5",
-      "best_price": 279.0,
+      "best_price": 299.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "best_title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
@@ -1578,7 +1527,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 279.0,
+          "price": 299.0,
           "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
           "title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
           "stock_status": "in_stock",
@@ -1591,7 +1540,7 @@
       "part_key": "MSI PRO B760M-A WiFi",
       "category": "Motherboard",
       "subcategory": "LGA1700",
-      "best_price": 179.0,
+      "best_price": 189.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
       "best_title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
@@ -1601,7 +1550,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 179.0,
+          "price": 189.0,
           "url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
           "title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
           "stock_status": "in_stock",
@@ -1623,14 +1572,23 @@
       "part_key": "Asus TUF Gaming B860-Plus WiFi",
       "category": "Motherboard",
       "subcategory": "LGA1851",
-      "best_price": 279.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/672006/asus-tuf-gaming-b860m-plus-wifi-lga1851-matx-desktop-motherboard",
-      "best_title": "ASUS TUF Gaming B860M-PLUS WiFi LGA1851 mATX Desktop Motherboard",
+      "best_price": 236.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
+      "best_title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104",
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 236.0,
+          "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
+          "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 279.0,
@@ -1639,15 +1597,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
-        },
-        {
-          "retailer": "MSY",
-          "price": 319.0,
-          "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
-          "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
         }
       ]
     },
@@ -1687,19 +1636,19 @@
       "part_key": "Gigabyte P650SS 650W Silver ATX PSU",
       "category": "PSU",
       "subcategory": "650W",
-      "best_price": 79.0,
+      "best_price": 75.0,
       "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/674381/gigabyte-p650ss-ice-650w-silver-atx-30-psu-white",
-      "best_title": "Gigabyte P650SS ICE 650W Silver ATX 3.0 PSU - White",
+      "best_url": "https://www.ple.com.au/products/667010/gigabyte-p650ss-650w-silver-atx-30-psu",
+      "best_title": "Gigabyte P650SS 650W Silver ATX 3.0 PSU",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 79.0,
-          "url": "https://www.ple.com.au/products/674381/gigabyte-p650ss-ice-650w-silver-atx-30-psu-white",
-          "title": "Gigabyte P650SS ICE 650W Silver ATX 3.0 PSU - White",
+          "price": 75.0,
+          "url": "https://www.ple.com.au/products/667010/gigabyte-p650ss-650w-silver-atx-30-psu",
+          "title": "Gigabyte P650SS 650W Silver ATX 3.0 PSU",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
@@ -2435,7 +2384,7 @@
       "price": 149.0,
       "url": "https://www.ple.com.au/products/687958/amd-ryzen-5-5500f-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": null
     },
@@ -2661,7 +2610,7 @@
       "price": 399.0,
       "url": "https://www.ple.com.au/products/680371/amd-ryzen-5-7500x3d-6-core-12-thread-up-to-45ghz-am5-no-hsf-retail-box",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": null
     },
@@ -3511,7 +3460,7 @@
       "subcategory": "RTX 50-series",
       "retailer": "MSY",
       "title": "Asus Dual GeForce RTX 5060 Ti O8G Graphics Card (DUAL-RTX5060TI-O8G)",
-      "price": 799.0,
+      "price": 899.0,
       "url": "https://www.msy.com.au/product/asus-dual-geforce-rtx-5060-ti-o8g-graphics-card-dual-rtx5060ti-o8g-82678",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3662,9 +3611,9 @@
       "category": "GPU",
       "subcategory": "RTX 50-series",
       "retailer": "PLE Computers",
-      "title": "Gigabyte GeForce RTX 5090 Aorus Master 32GB GDDR7",
-      "price": 16999.0,
-      "url": "https://www.ple.com.au/products/672364/gigabyte-geforce-rtx-5090-aorus-master-32gb-gddr7",
+      "title": "PNY GeForce RTX 5090 Triple Fan OC 32GB GDDR7",
+      "price": 14999.0,
+      "url": "https://www.ple.com.au/products/672771/pny-geforce-rtx-5090-triple-fan-oc-32gb-gddr7",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
@@ -3785,11 +3734,11 @@
       "subcategory": "RX 9000-series",
       "retailer": "MSY",
       "title": "Asus Dual Radeon RX 9060 XT 16G Graphics Card (DUAL-RX9060XT-16G)",
-      "price": 779.0,
+      "price": 789.0,
       "url": "https://www.msy.com.au/product/asus-dual-radeon-rx-9060-xt-16g-graphics-card-dual-rx9060xt-16g-90401",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": null,
+      "stock_qty": 90401,
       "image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Asus-Dual-Radeon-RX-9060-XT-16G-Graphics-Card-DUAL-RX9060XT-16G-9.jpg"
     },
     {
@@ -3834,13 +3783,12 @@
       "category": "GPU",
       "subcategory": "RX 9000-series",
       "retailer": "PLE Computers",
-      "title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-      "price": 1099.0,
-      "url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-      "status": "OK",
-      "stock_status": "unknown",
-      "stock_qty": null,
-      "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "Gigabyte Gaming RX 9070",
@@ -3871,13 +3819,12 @@
       "category": "GPU",
       "subcategory": "RX 9000-series",
       "retailer": "PLE Computers",
-      "title": "Gigabyte Radeon RX 9070 Gaming OC 16GB GDDR6",
-      "price": 1099.0,
-      "url": "https://www.ple.com.au/products/672552/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6",
-      "status": "OK",
-      "stock_status": "unknown",
-      "stock_qty": null,
-      "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "AMD Radeon RX 9070 XT",
@@ -3911,7 +3858,7 @@
       "subcategory": "RX 9000-series",
       "retailer": "MSY",
       "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12G Graphics Card (GV-R907GREGAMING OC-12GD)",
-      "price": 839.0,
+      "price": 899.0,
       "url": "https://www.msy.com.au/product/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-graphics-card-gv-r907gregaming-oc-12gd-94447",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3923,12 +3870,13 @@
       "category": "GPU",
       "subcategory": "RX 9000-series",
       "retailer": "PLE Computers",
-      "title": null,
-      "price": null,
-      "url": null,
-      "status": "NO_MATCH",
-      "stock_status": null,
-      "stock_qty": null
+      "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12GB GDDR6",
+      "price": 949.0,
+      "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
+      "status": "OK",
+      "stock_status": "unknown",
+      "stock_qty": null,
+      "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
     {
       "part_key": "Asus Prime RX 9070 XT",
@@ -5024,7 +4972,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
-      "price": 279.0,
+      "price": 299.0,
       "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5110,12 +5058,13 @@
       "category": "Motherboard",
       "subcategory": "AM5",
       "retailer": "PLE Computers",
-      "title": null,
-      "price": null,
-      "url": null,
-      "status": "NO_MATCH",
-      "stock_status": null,
-      "stock_qty": null
+      "title": "MSI B850 Gaming Plus WiFi PZ AM5 ATX Desktop Motherboard",
+      "price": 369.0,
+      "url": "https://www.ple.com.au/products/679545/msi-b850-gaming-plus-wifi-pz-am5-atx-desktop-motherboard",
+      "status": "OK",
+      "stock_status": "in_stock",
+      "stock_qty": null,
+      "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
     },
     {
       "part_key": "Asus Prime X870-P WiFi CSM",
@@ -5243,7 +5192,7 @@
       "subcategory": "LGA1700",
       "retailer": "MSY",
       "title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
-      "price": 179.0,
+      "price": 189.0,
       "url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5319,7 +5268,7 @@
       "subcategory": "LGA1851",
       "retailer": "MSY",
       "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-      "price": 319.0,
+      "price": 236.0,
       "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5881,9 +5830,9 @@
       "category": "PSU",
       "subcategory": "650W",
       "retailer": "PLE Computers",
-      "title": "Gigabyte P650SS ICE 650W Silver ATX 3.0 PSU - White",
-      "price": 79.0,
-      "url": "https://www.ple.com.au/products/674381/gigabyte-p650ss-ice-650w-silver-atx-30-psu-white",
+      "title": "Gigabyte P650SS 650W Silver ATX 3.0 PSU",
+      "price": 75.0,
+      "url": "https://www.ple.com.au/products/667010/gigabyte-p650ss-650w-silver-atx-30-psu",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
@@ -6130,13 +6079,12 @@
       "category": "Case",
       "subcategory": "Full Tower",
       "retailer": "MSY",
-      "title": "Lian Li Vector V100R Mini Compact mATX Case - Black with 120mm Fans (PC-V100RMIX)",
-      "price": 105.0,
-      "url": "https://www.msy.com.au/product/lian-li-vector-v100r-mini-compact-matx-case-black-with-120mm-fans-pc-v100rmix-91863",
-      "status": "OK",
-      "stock_status": "in_stock",
-      "stock_qty": 91863,
-      "image_url": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Lian-Li-Cases-Lian-Li-Vector-V100R-Mini-Compact-mATX-Case-Black-with-120mm-Fans-V100RMIX-7.jpg"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "Lian Li Vector V100R Mini Compact Case",
@@ -6203,13 +6151,13 @@
       "category": "Case",
       "subcategory": "Micro ATX",
       "retailer": "MSY",
-      "title": "Okinos Cypress 3 ARGB Mid Tower Micro ATX Case (CAO-CP3ARGB)",
+      "title": "Okinos Cypress 3 Genuine Walnut Wood Mid Tower Micro ATX Case (CAO-CP3WOOD)",
       "price": 59.0,
-      "url": "https://www.msy.com.au/product/okinos-cypress-3-argb-mid-tower-micro-atx-case-cao-cp3argb-82472",
+      "url": "https://www.msy.com.au/product/okinos-cypress-3-genuine-walnut-wood-mid-tower-micro-atx-case-cao-cp3wood-82471",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": 82472,
-      "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-ARGB-Mid-Tower-Micro-ATX-Case-CAO-CP3ARGB-3.jpg"
+      "stock_qty": 82471,
+      "image_url": "https://assets.msy.com.au/newsite/images/202504/thumb_img/Okinos-Cases-Okinos-Cypress-3-Genuine-Walnut-Wood-Mid-Tower-Micro-ATX-Case-CAO-CP3WOOD-3.jpg"
     },
     {
       "part_key": "Okinos AQUA UNO Micro-ATX Case",
