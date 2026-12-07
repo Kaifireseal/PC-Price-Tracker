@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:50:05.798192+00:00",
+  "generated_at": "2026-12-07T02:05:36.636076+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -38,7 +38,7 @@
       "part_key": "AMD Ryzen 5 5600",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 179.0,
+      "best_price": 167.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
       "best_title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
@@ -48,7 +48,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 179.0,
+          "price": 167.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
           "title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
           "stock_status": "in_stock",
@@ -212,14 +212,23 @@
       "part_key": "AMD Ryzen 5 7600",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 299.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/657118/amd-ryzen-5-7600-6-core-12-thread-up-to-52ghz-am5-with-wraith-stealth-cooler",
-      "best_title": "AMD Ryzen 5 7600 6 Core 12 Thread Up To 5.2GHz AM5 - With Wraith Stealth Cooler",
-      "best_stock_status": "unknown",
+      "best_price": 283.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
+      "best_title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202301/thumb_img/AMD-CPU-AMD-Ryzen-5-7600-6-Core-AM5-5-2GHz-CPU-Processor-with-Wraith-Stealth-Cooler-9.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 283.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
+          "title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202301/thumb_img/AMD-CPU-AMD-Ryzen-5-7600-6-Core-AM5-5-2GHz-CPU-Processor-with-Wraith-Stealth-Cooler-9.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 299.0,
@@ -228,15 +237,6 @@
           "stock_status": "unknown",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 315.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
-          "title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202301/thumb_img/AMD-CPU-AMD-Ryzen-5-7600-6-Core-AM5-5-2GHz-CPU-Processor-with-Wraith-Stealth-Cooler-9.jpg"
         }
       ]
     },
@@ -299,14 +299,23 @@
       "part_key": "AMD Ryzen 5 9600X",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 346.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/667598/amd-ryzen-5-9600x-6-core-12-thread-up-to-54ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 5 9600X 6 Core 12 Thread Up To 5.4GHz AM5 - No HSF Retail Box",
+      "best_price": 345.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
+      "best_title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 78588,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 345.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
+          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 78588,
+          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 346.0,
@@ -315,15 +324,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 349.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
-          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 78588,
-          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
         }
       ]
     },
@@ -363,7 +363,7 @@
       "part_key": "AMD Ryzen 7 7800X3D",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 569.0,
+      "best_price": 527.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
       "best_title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
@@ -373,7 +373,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 569.0,
+          "price": 527.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
           "title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
           "stock_status": "in_stock",
@@ -450,14 +450,23 @@
       "part_key": "AMD Ryzen 9 9900X3D",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 884.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/673965/amd-ryzen-9-9900x3d-12-core-24-thread-up-to-55ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 9 9900X3D 12 Core 24 Thread Up To 5.5GHz AM5 - No HSF Retail Box",
+      "best_price": 847.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
+      "best_title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 82018,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 847.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
+          "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 82018,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 884.0,
@@ -466,15 +475,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 899.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
-          "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 82018,
-          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D-12-Core-AM5-5-5GHz-CPU-Processor-100-100001368WOF-1.jpg"
         }
       ]
     },
@@ -482,7 +482,7 @@
       "part_key": "AMD Ryzen 9 9950X",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 929.0,
+      "best_price": 887.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
       "best_title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
@@ -492,7 +492,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 929.0,
+          "price": 887.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
           "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
           "stock_status": "unknown",
@@ -514,7 +514,7 @@
       "part_key": "AMD Ryzen 9 9950X3D",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 1029.0,
+      "best_price": 937.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d-16-core-am5-5-7ghz-cpu-processor-100-100000719wof-81996",
       "best_title": "AMD Ryzen 9 9950X3D 16 Core AM5 5.7GHz CPU Processor (100-100000719WOF)",
@@ -524,7 +524,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 1029.0,
+          "price": 937.0,
           "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d-16-core-am5-5-7ghz-cpu-processor-100-100000719wof-81996",
           "title": "AMD Ryzen 9 9950X3D 16 Core AM5 5.7GHz CPU Processor (100-100000719WOF)",
           "stock_status": "in_stock",
@@ -546,14 +546,23 @@
       "part_key": "AMD Ryzen 9 9950X3D2",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 1379.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/683663/amd-ryzen-9-9950x3d2-dual-edition-16-core-32-thread-up-to-56ghz-am5-no-hsf-retail-box",
-      "best_title": "AMD Ryzen 9 9950X3D2 Dual Edition 16 Core 32 Thread Up to 5.6GHz AM5 - No HSF Retail Box",
+      "best_price": 1377.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
+      "best_title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 93636,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 1377.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
+          "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 93636,
+          "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 1379.0,
@@ -562,15 +571,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 1389.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
-          "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 93636,
-          "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
         }
       ]
     },
@@ -1147,11 +1147,11 @@
         },
         {
           "retailer": "MSY",
-          "price": 13999.0,
+          "price": 17999.0,
           "url": "https://www.msy.com.au/product/gigabyte-geforce-rtx-5090-gaming-oc-32g-graphics-card-gv-n5090gaming-oc-32gd-81389",
           "title": "Gigabyte GeForce RTX 5090 Gaming OC 32G Graphics Card (GV-N5090GAMING OC-32GD)",
           "stock_status": "in_stock",
-          "stock_qty": null,
+          "stock_qty": 81389,
           "image_url": "https://assets.msy.com.au/newsite/images/202501/thumb_img/Gigabyte-GeForce-RTX-5090-Gaming-OC-32G-Graphics-Card-GV-N5090GAMING-OC-32GD-7.jpg"
         }
       ]
@@ -1205,7 +1205,7 @@
           "price": 799.0,
           "url": "https://www.ple.com.au/products/683131/asus-radeon-rx-9060-xt-dual-16gb-gddr6",
           "title": "ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1269,7 +1269,7 @@
           "price": 2049.0,
           "url": "https://www.ple.com.au/products/689386/asus-radeon-rx-9070-xt-tuf-gaming-oc-onimusha-edition-16gb-gddr6",
           "title": "ASUS Radeon RX 9070 XT TUF Gaming OC Onimusha Edition 16GB GDDR6",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1302,22 +1302,22 @@
       "part_key": "Sapphire Pulse RX 9070 XT",
       "category": "GPU",
       "subcategory": "RX 9000-series",
-      "best_price": 1399.0,
+      "best_price": 1499.0,
       "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pulse-gaming-16g-oc-graphics-card-11348-03-20g-81933",
-      "best_title": "Sapphire Radeon RX 9070 XT Pulse Gaming 16G OC Graphics Card (11348-03-20G)",
+      "best_url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pure-gaming-16g-oc-graphics-card-11348-02-20g-81940",
+      "best_title": "Sapphire Radeon RX 9070 XT Pure Gaming 16G OC Graphics Card (11348-02-20G)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pulse-Gaming-16G-OC-Graphics-Card-11348-03-20G-6.jpg",
+      "best_stock_qty": 81940,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pure-Gaming-16G-OC-Graphics-Card-11348-02-20G-8.jpg",
       "offers": [
         {
           "retailer": "MSY",
-          "price": 1399.0,
-          "url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pulse-gaming-16g-oc-graphics-card-11348-03-20g-81933",
-          "title": "Sapphire Radeon RX 9070 XT Pulse Gaming 16G OC Graphics Card (11348-03-20G)",
+          "price": 1499.0,
+          "url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pure-gaming-16g-oc-graphics-card-11348-02-20g-81940",
+          "title": "Sapphire Radeon RX 9070 XT Pure Gaming 16G OC Graphics Card (11348-02-20G)",
           "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pulse-Gaming-16G-OC-Graphics-Card-11348-03-20G-6.jpg"
+          "stock_qty": 81940,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pure-Gaming-16G-OC-Graphics-Card-11348-02-20G-8.jpg"
         },
         {
           "retailer": "PLE Computers",
@@ -1334,7 +1334,7 @@
       "part_key": "MSI MAG 27in FHD Rapid IPS 200Hz Monitor",
       "category": "Monitor",
       "subcategory": "1080p",
-      "best_price": 125.0,
+      "best_price": 189.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/msi-mag-27in-fhd-rapid-ips-200hz-adaptive-sync-gaming-monitor-mag-275f-e20-93297",
       "best_title": "MSI MAG 27in FHD Rapid IPS 200Hz Adaptive-Sync Gaming Monitor (MAG 275F E20)",
@@ -1344,7 +1344,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 125.0,
+          "price": 189.0,
           "url": "https://www.msy.com.au/product/msi-mag-27in-fhd-rapid-ips-200hz-adaptive-sync-gaming-monitor-mag-275f-e20-93297",
           "title": "MSI MAG 27in FHD Rapid IPS 200Hz Adaptive-Sync Gaming Monitor (MAG 275F E20)",
           "stock_status": "in_stock",
@@ -1361,7 +1361,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
       "best_title": "MSI MAG 275QF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
-      "best_stock_status": "unknown",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-88494-64060-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
@@ -1370,7 +1370,7 @@
           "price": 249.0,
           "url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
           "title": "MSI MAG 275QF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-88494-64060-light.png?auto=format&w=96&h=96&fit=max"
         }
@@ -1467,7 +1467,7 @@
       "part_key": "MSI MAG B650 Tomahawk WiFi",
       "category": "Motherboard",
       "subcategory": "AM5",
-      "best_price": 279.0,
+      "best_price": 299.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "best_title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
@@ -1477,7 +1477,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 279.0,
+          "price": 299.0,
           "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
           "title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
           "stock_status": "in_stock",
@@ -1487,10 +1487,33 @@
       ]
     },
     {
+      "part_key": "MSI MAG X870 Tomahawk WiFi",
+      "category": "Motherboard",
+      "subcategory": "AM5",
+      "best_price": 589.0,
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/681718/msi-mag-x870e-tomahawk-max-wifi-am5-atx-desktop-motherboard",
+      "best_title": "MSI MAG X870E Tomahawk Max WiFi AM5 ATX Desktop Motherboard",
+      "best_stock_status": "in_stock",
+      "best_stock_qty": null,
+      "best_image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104",
+      "offers": [
+        {
+          "retailer": "PLE Computers",
+          "price": 589.0,
+          "url": "https://www.ple.com.au/products/681718/msi-mag-x870e-tomahawk-max-wifi-am5-atx-desktop-motherboard",
+          "title": "MSI MAG X870E Tomahawk Max WiFi AM5 ATX Desktop Motherboard",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
+        }
+      ]
+    },
+    {
       "part_key": "MSI PRO B760M-A WiFi",
       "category": "Motherboard",
       "subcategory": "LGA1700",
-      "best_price": 179.0,
+      "best_price": 189.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
       "best_title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
@@ -1500,7 +1523,7 @@
       "offers": [
         {
           "retailer": "MSY",
-          "price": 179.0,
+          "price": 189.0,
           "url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
           "title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
           "stock_status": "in_stock",
@@ -1522,23 +1545,14 @@
       "part_key": "Asus TUF Gaming B860-Plus WiFi",
       "category": "Motherboard",
       "subcategory": "LGA1851",
-      "best_price": 236.0,
-      "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
-      "best_title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
+      "best_price": 279.0,
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/672006/asus-tuf-gaming-b860m-plus-wifi-lga1851-matx-desktop-motherboard",
+      "best_title": "ASUS TUF Gaming B860M-PLUS WiFi LGA1851 mATX Desktop Motherboard",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg",
+      "best_image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104",
       "offers": [
-        {
-          "retailer": "MSY",
-          "price": 236.0,
-          "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
-          "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
-        },
         {
           "retailer": "PLE Computers",
           "price": 279.0,
@@ -1547,6 +1561,15 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
+        },
+        {
+          "retailer": "MSY",
+          "price": 319.0,
+          "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
+          "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
         }
       ]
     },
@@ -1623,22 +1646,22 @@
       "part_key": "Asus TUF Gaming 750W Bronze ATX PSU",
       "category": "PSU",
       "subcategory": "750W",
-      "best_price": 179.0,
+      "best_price": 72.0,
       "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/asus-750w-tuf-gaming-80-gold-rated-power-supply-tuf-gaming-750g-72896",
-      "best_title": "ASUS 750W TUF Gaming 80+ Gold Rated Power Supply (TUF-GAMING-750G)",
+      "best_url": "https://www.msy.com.au/product/asus-prime-750w-80-bronze-atx-power-supply-black-prime-750b-black-85490",
+      "best_title": "Asus Prime 750W 80+ Bronze ATX Power Supply - Black (PRIME-750B-BLACK)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": 72896,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202309/thumb_img/Power-Supply-PSU-ASUS-750W-TUF-Gaming-80-Gold-Rated-Power-Supply-6.jpg",
+      "best_stock_qty": 85490,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Power-Supply-PSU-Asus-Prime-750W-80-Bronze-ATX-Power-Supply-Black-PRIME-750B-BLACK-7.jpg",
       "offers": [
         {
           "retailer": "MSY",
-          "price": 179.0,
-          "url": "https://www.msy.com.au/product/asus-750w-tuf-gaming-80-gold-rated-power-supply-tuf-gaming-750g-72896",
-          "title": "ASUS 750W TUF Gaming 80+ Gold Rated Power Supply (TUF-GAMING-750G)",
+          "price": 72.0,
+          "url": "https://www.msy.com.au/product/asus-prime-750w-80-bronze-atx-power-supply-black-prime-750b-black-85490",
+          "title": "Asus Prime 750W 80+ Bronze ATX Power Supply - Black (PRIME-750B-BLACK)",
           "stock_status": "in_stock",
-          "stock_qty": 72896,
-          "image_url": "https://assets.msy.com.au/newsite/images/202309/thumb_img/Power-Supply-PSU-ASUS-750W-TUF-Gaming-80-Gold-Rated-Power-Supply-6.jpg"
+          "stock_qty": 85490,
+          "image_url": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Power-Supply-PSU-Asus-Prime-750W-80-Bronze-ATX-Power-Supply-Black-PRIME-750B-BLACK-7.jpg"
         }
       ]
     },
@@ -1688,35 +1711,12 @@
         },
         {
           "retailer": "MSY",
-          "price": 178.0,
+          "price": 179.0,
           "url": "https://www.msy.com.au/product/corsair-750w-rm750e-cybenetics-gold-fully-modular-atx-3-1-power-supply-white-cp-9020292-au-85145",
           "title": "Corsair 750W RM750e Cybenetics Gold Fully Modular ATX 3.1 Power Supply - White (CP-9020292-AU)",
           "stock_status": "in_stock",
           "stock_qty": 85145,
           "image_url": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Power-Supply-PSU-Corsair-750W-RM750e-Cybenetics-Gold-Fully-Modular-ATX-3-1-Power-Supply-White-CP-9020292-AU-5.jpg"
-        }
-      ]
-    },
-    {
-      "part_key": "MSI 750W MAG Gold ATX Modular PSU",
-      "category": "PSU",
-      "subcategory": "750W",
-      "best_price": 119.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
-      "best_title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-      "best_stock_status": "unknown",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
-      "offers": [
-        {
-          "retailer": "PLE Computers",
-          "price": 119.0,
-          "url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
-          "title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-          "stock_status": "unknown",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
       ]
     },
@@ -2368,7 +2368,7 @@
       "subcategory": "AM4",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 5600 6 Core AM4 4.4Ghz CPU Processor with Wraith Stealth Cooler (100-100000927BOX)",
-      "price": 179.0,
+      "price": 167.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-5600-6-core-am4-4-4ghz-cpu-processor-with-wraith-stealth-cooler-100-100000927box-62808",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2582,7 +2582,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 7600 6 Core AM5 5.1GHz CPU Processor with Wraith Stealth Cooler (100-100001015BOX)",
-      "price": 315.0,
+      "price": 283.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-7600-6-core-am5-5-1ghz-cpu-processor-with-wraith-stealth-cooler-100-100001015box-68285",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2683,7 +2683,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-      "price": 349.0,
+      "price": 345.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2759,7 +2759,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 7 7800X3D 8 Core AM5 5GHz CPU Processor (100-100000910WOF)",
-      "price": 569.0,
+      "price": 527.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-7-7800x3d-8-core-am5-5ghz-cpu-processor-100-100000910wof-69583",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2872,7 +2872,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9900X3D 12 Core AM5 5.5GHz CPU Processor (100-100001368WOF)",
-      "price": 899.0,
+      "price": 847.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9900x3d-12-core-am5-5-5ghz-cpu-processor-100-100001368wof-82018",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2910,7 +2910,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-      "price": 929.0,
+      "price": 887.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
       "status": "OK",
       "stock_status": "unknown",
@@ -2936,7 +2936,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X3D 16 Core AM5 5.7GHz CPU Processor (100-100000719WOF)",
-      "price": 1029.0,
+      "price": 937.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d-16-core-am5-5-7ghz-cpu-processor-100-100000719wof-81996",
       "status": "OK",
       "stock_status": "in_stock",
@@ -2962,7 +2962,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
-      "price": 1389.0,
+      "price": 1377.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3562,11 +3562,11 @@
       "subcategory": "RTX 50-series",
       "retailer": "MSY",
       "title": "Gigabyte GeForce RTX 5090 Gaming OC 32G Graphics Card (GV-N5090GAMING OC-32GD)",
-      "price": 13999.0,
+      "price": 17999.0,
       "url": "https://www.msy.com.au/product/gigabyte-geforce-rtx-5090-gaming-oc-32g-graphics-card-gv-n5090gaming-oc-32gd-81389",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": null,
+      "stock_qty": 81389,
       "image_url": "https://assets.msy.com.au/newsite/images/202501/thumb_img/Gigabyte-GeForce-RTX-5090-Gaming-OC-32G-Graphics-Card-GV-N5090GAMING-OC-32GD-7.jpg"
     },
     {
@@ -3713,7 +3713,7 @@
       "price": 799.0,
       "url": "https://www.ple.com.au/products/683131/asus-radeon-rx-9060-xt-dual-16gb-gddr6",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -3874,7 +3874,7 @@
       "price": 2049.0,
       "url": "https://www.ple.com.au/products/689386/asus-radeon-rx-9070-xt-tuf-gaming-oc-onimusha-edition-16gb-gddr6",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -3895,13 +3895,13 @@
       "category": "GPU",
       "subcategory": "RX 9000-series",
       "retailer": "MSY",
-      "title": "Sapphire Radeon RX 9070 XT Pulse Gaming 16G OC Graphics Card (11348-03-20G)",
-      "price": 1399.0,
-      "url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pulse-gaming-16g-oc-graphics-card-11348-03-20g-81933",
+      "title": "Sapphire Radeon RX 9070 XT Pure Gaming 16G OC Graphics Card (11348-02-20G)",
+      "price": 1499.0,
+      "url": "https://www.msy.com.au/product/sapphire-radeon-rx-9070-xt-pure-gaming-16g-oc-graphics-card-11348-02-20g-81940",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": null,
-      "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pulse-Gaming-16G-OC-Graphics-Card-11348-03-20G-6.jpg"
+      "stock_qty": 81940,
+      "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Sapphire-Radeon-RX-9070-XT-Pure-Gaming-16G-OC-Graphics-Card-11348-02-20G-8.jpg"
     },
     {
       "part_key": "Sapphire Pulse RX 9070 XT",
@@ -4934,7 +4934,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
-      "price": 279.0,
+      "price": 299.0,
       "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5093,12 +5093,13 @@
       "category": "Motherboard",
       "subcategory": "AM5",
       "retailer": "PLE Computers",
-      "title": null,
-      "price": null,
-      "url": null,
-      "status": "NO_MATCH",
-      "stock_status": null,
-      "stock_qty": null
+      "title": "MSI MAG X870E Tomahawk Max WiFi AM5 ATX Desktop Motherboard",
+      "price": 589.0,
+      "url": "https://www.ple.com.au/products/681718/msi-mag-x870e-tomahawk-max-wifi-am5-atx-desktop-motherboard",
+      "status": "OK",
+      "stock_status": "in_stock",
+      "stock_qty": null,
+      "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
     },
     {
       "part_key": "Asus Prime Z790-P WiFi CSM",
@@ -5154,7 +5155,7 @@
       "subcategory": "LGA1700",
       "retailer": "MSY",
       "title": "MSI Pro B760M-A WiFi DDR5 LGA 1700 mATX Motherboard (PRO B760M-A WIFI)",
-      "price": 179.0,
+      "price": 189.0,
       "url": "https://www.msy.com.au/product/msi-pro-b760m-a-wifi-ddr5-lga-1700-matx-motherboard-pro-b760m-a-wifi-84138",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5229,7 +5230,7 @@
       "subcategory": "LGA1851",
       "retailer": "MSY",
       "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-      "price": 236.0,
+      "price": 319.0,
       "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5303,7 +5304,7 @@
       "subcategory": "1080p",
       "retailer": "MSY",
       "title": "MSI MAG 27in FHD Rapid IPS 200Hz Adaptive-Sync Gaming Monitor (MAG 275F E20)",
-      "price": 125.0,
+      "price": 189.0,
       "url": "https://www.msy.com.au/product/msi-mag-27in-fhd-rapid-ips-200hz-adaptive-sync-gaming-monitor-mag-275f-e20-93297",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5355,7 +5356,7 @@
       "price": 249.0,
       "url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-88494-64060-light.png?auto=format&w=96&h=96&fit=max"
     },
@@ -5521,7 +5522,7 @@
       "subcategory": "750W",
       "retailer": "MSY",
       "title": "Corsair 750W RM750e Cybenetics Gold Fully Modular ATX 3.1 Power Supply - White (CP-9020292-AU)",
-      "price": 178.0,
+      "price": 179.0,
       "url": "https://www.msy.com.au/product/corsair-750w-rm750e-cybenetics-gold-fully-modular-atx-3-1-power-supply-white-cp-9020292-au-85145",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5632,13 +5633,13 @@
       "category": "PSU",
       "subcategory": "750W",
       "retailer": "MSY",
-      "title": "ASUS 750W TUF Gaming 80+ Gold Rated Power Supply (TUF-GAMING-750G)",
-      "price": 179.0,
-      "url": "https://www.msy.com.au/product/asus-750w-tuf-gaming-80-gold-rated-power-supply-tuf-gaming-750g-72896",
+      "title": "Asus Prime 750W 80+ Bronze ATX Power Supply - Black (PRIME-750B-BLACK)",
+      "price": 72.0,
+      "url": "https://www.msy.com.au/product/asus-prime-750w-80-bronze-atx-power-supply-black-prime-750b-black-85490",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": 72896,
-      "image_url": "https://assets.msy.com.au/newsite/images/202309/thumb_img/Power-Supply-PSU-ASUS-750W-TUF-Gaming-80-Gold-Rated-Power-Supply-6.jpg"
+      "stock_qty": 85490,
+      "image_url": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Power-Supply-PSU-Asus-Prime-750W-80-Bronze-ATX-Power-Supply-Black-PRIME-750B-BLACK-7.jpg"
     },
     {
       "part_key": "Asus TUF Gaming 750W Bronze ATX PSU",
@@ -5755,13 +5756,12 @@
       "category": "PSU",
       "subcategory": "750W",
       "retailer": "PLE Computers",
-      "title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-      "price": 119.0,
-      "url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
-      "status": "OK",
-      "stock_status": "unknown",
-      "stock_qty": null,
-      "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "Gigabyte P650SS 650W Silver ATX PSU",
