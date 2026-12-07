@@ -1,5 +1,5 @@
 {
-  "name": "AU PC Part Price Tracker",
+  "name": "Partscope",
   "short_name": "PC Prices",
   "description": "Daily-tracked PC part prices across Australian retailers.",
   "start_url": "./",
