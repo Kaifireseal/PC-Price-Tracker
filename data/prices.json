@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:56:46.996131+00:00",
+  "generated_at": "2026-12-10T09:03:47.341336+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -102,20 +102,20 @@
       "part_key": "AMD Ryzen 7 5700X",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 224.0,
+      "best_price": 299.0,
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
       "best_title": "AMD Ryzen 7 5700X 8 Core 16 Thread Up To 4.6Ghz AM4 - No HSF Retail Box",
-      "best_stock_status": "unknown",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-7-5700X-8-Core-AM4-4-6GHz-CPU-Processor-100-100000926WOF-4.jpg",
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 224.0,
+          "price": 299.0,
           "url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
           "title": "AMD Ryzen 7 5700X 8 Core 16 Thread Up To 4.6Ghz AM4 - No HSF Retail Box",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
         },
@@ -1361,7 +1361,7 @@
       "part_key": "MSI MAG 275QF-E20 WQHD Monitor",
       "category": "Monitor",
       "subcategory": "1440p",
-      "best_price": 199.0,
+      "best_price": 249.0,
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
       "best_title": "MSI MAG 275QF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
@@ -1371,7 +1371,7 @@
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 199.0,
+          "price": 249.0,
           "url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
           "title": "MSI MAG 275QF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
           "stock_status": "in_stock",
@@ -1719,20 +1719,20 @@
       "part_key": "MSI 750W MAG Gold ATX Modular PSU",
       "category": "PSU",
       "subcategory": "750W",
-      "best_price": 119.0,
+      "best_price": 84.0,
       "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
-      "best_title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-      "best_stock_status": "unknown",
+      "best_url": "https://www.ple.com.au/products/683067/msi-mag-a750bn-pcie5-iii-750w-bronze-pcie-51-atx-31-psu",
+      "best_title": "MSI MAG A750BN PCIE5 III - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 119.0,
-          "url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
-          "title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-          "stock_status": "unknown",
+          "price": 84.0,
+          "url": "https://www.ple.com.au/products/683067/msi-mag-a750bn-pcie5-iii-750w-bronze-pcie-51-atx-31-psu",
+          "title": "MSI MAG A750BN PCIE5 III - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
@@ -1926,9 +1926,9 @@
         },
         {
           "retailer": "PLE Computers",
-          "price": 799.0,
-          "url": "https://www.ple.com.au/products/688729/corsair-vengeance-rgb-32gb-kit-2x16gb-xmpexpo-ddr5-6000-c38-grey-",
-          "title": "Corsair Vengeance RGB 32GB Kit (2x16GB) XMP/EXPO DDR5-6000 C38 (Grey)",
+          "price": 789.0,
+          "url": "https://www.ple.com.au/products/684167/corsair-vengeance-32gb-kit-2x16gb-xmp-ddr5-6000-c38",
+          "title": "Corsair Vengeance 32GB Kit (2x16GB) XMP DDR5-6000 C38",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
@@ -2039,7 +2039,7 @@
           "price": 999.0,
           "url": "https://www.ple.com.au/products/670441/kingston-fury-beast-rgb-32gb-kit-2x16gb-ddr5-6000-c36",
           "title": "Kingston FURY Beast RGB 32GB Kit (2x16GB) DDR5-6000 C36",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
@@ -2182,7 +2182,7 @@
       "part_key": "Samsung 990 Pro 4TB PCIe 4.0 NVMe SSD",
       "category": "SSD",
       "subcategory": "4TB",
-      "best_price": 1399.0,
+      "best_price": 1436.0,
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/662396/samsung-990-pro-pcie-gen4-nvme-m2-ssd-4tb",
       "best_title": "Samsung 990 Pro PCIe Gen4 NVMe M.2 SSD - 4TB",
@@ -2192,7 +2192,7 @@
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 1399.0,
+          "price": 1436.0,
           "url": "https://www.ple.com.au/products/662396/samsung-990-pro-pcie-gen4-nvme-m2-ssd-4tb",
           "title": "Samsung 990 Pro PCIe Gen4 NVMe M.2 SSD - 4TB",
           "stock_status": "unknown",
@@ -2205,23 +2205,14 @@
       "part_key": "Kingston NV3 500GB NVMe SSD",
       "category": "SSD",
       "subcategory": "500GB",
-      "best_price": 149.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/668615/kingston-nv3-pcie-gen4-nvme-m2-ssd-500gb",
-      "best_title": "Kingston NV3 PCIe Gen4 NVMe M.2 SSD - 500GB",
+      "best_price": 168.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/kingston-500gb-nv3-pcie-gen4-m-2-2280-nvme-ssd-snv3s-500g-80980",
+      "best_title": "Kingston 500GB NV3 PCIe Gen4 M.2 2280 NVMe SSD (SNV3S/500G)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
+      "best_stock_qty": 80980,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202412/thumb_img/SSD-Hard-Drives-Kingston-500GB-NV3-PCIe-Gen4-M-2-2280-NVMe-SSD-SNV3S-500G-2.jpg",
       "offers": [
-        {
-          "retailer": "PLE Computers",
-          "price": 149.0,
-          "url": "https://www.ple.com.au/products/668615/kingston-nv3-pcie-gen4-nvme-m2-ssd-500gb",
-          "title": "Kingston NV3 PCIe Gen4 NVMe M.2 SSD - 500GB",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
-        },
         {
           "retailer": "MSY",
           "price": 168.0,
@@ -2230,6 +2221,15 @@
           "stock_status": "in_stock",
           "stock_qty": 80980,
           "image_url": "https://assets.msy.com.au/newsite/images/202412/thumb_img/SSD-Hard-Drives-Kingston-500GB-NV3-PCIe-Gen4-M-2-2280-NVMe-SSD-SNV3S-500G-2.jpg"
+        },
+        {
+          "retailer": "PLE Computers",
+          "price": 169.0,
+          "url": "https://www.ple.com.au/products/668615/kingston-nv3-pcie-gen4-nvme-m2-ssd-500gb",
+          "title": "Kingston NV3 PCIe Gen4 NVMe M.2 SSD - 500GB",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
       ]
     }
@@ -2452,10 +2452,10 @@
       "subcategory": "AM4",
       "retailer": "PLE Computers",
       "title": "AMD Ryzen 7 5700X 8 Core 16 Thread Up To 4.6Ghz AM4 - No HSF Retail Box",
-      "price": 224.0,
+      "price": 299.0,
       "url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": null
     },
@@ -4301,9 +4301,9 @@
       "category": "RAM",
       "subcategory": "DDR5",
       "retailer": "PLE Computers",
-      "title": "Corsair Vengeance RGB 32GB Kit (2x16GB) XMP/EXPO DDR5-6000 C38 (Grey)",
-      "price": 799.0,
-      "url": "https://www.ple.com.au/products/688729/corsair-vengeance-rgb-32gb-kit-2x16gb-xmpexpo-ddr5-6000-c38-grey-",
+      "title": "Corsair Vengeance 32GB Kit (2x16GB) XMP DDR5-6000 C38",
+      "price": 789.0,
+      "url": "https://www.ple.com.au/products/684167/corsair-vengeance-32gb-kit-2x16gb-xmp-ddr5-6000-c38",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
@@ -4343,7 +4343,7 @@
       "price": 999.0,
       "url": "https://www.ple.com.au/products/670441/kingston-fury-beast-rgb-32gb-kit-2x16gb-ddr5-6000-c36",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
     },
@@ -4572,7 +4572,7 @@
       "subcategory": "500GB",
       "retailer": "PLE Computers",
       "title": "Kingston NV3 PCIe Gen4 NVMe M.2 SSD - 500GB",
-      "price": 149.0,
+      "price": 169.0,
       "url": "https://www.ple.com.au/products/668615/kingston-nv3-pcie-gen4-nvme-m2-ssd-500gb",
       "status": "OK",
       "stock_status": "in_stock",
@@ -4795,7 +4795,7 @@
       "subcategory": "4TB",
       "retailer": "PLE Computers",
       "title": "Samsung 990 Pro PCIe Gen4 NVMe M.2 SSD - 4TB",
-      "price": 1399.0,
+      "price": 1436.0,
       "url": "https://www.ple.com.au/products/662396/samsung-990-pro-pcie-gen4-nvme-m2-ssd-4tb",
       "status": "OK",
       "stock_status": "unknown",
@@ -5348,7 +5348,7 @@
       "subcategory": "1440p",
       "retailer": "PLE Computers",
       "title": "MSI MAG 275QF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
-      "price": 199.0,
+      "price": 249.0,
       "url": "https://www.ple.com.au/products/681570/msi-mag-275qf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5751,11 +5751,11 @@
       "category": "PSU",
       "subcategory": "750W",
       "retailer": "PLE Computers",
-      "title": "MSI MAG A750BN PCIE5 II - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
-      "price": 119.0,
-      "url": "https://www.ple.com.au/products/689142/msi-mag-a750bn-pcie5-ii-750w-bronze-pcie-51-atx-31-psu",
+      "title": "MSI MAG A750BN PCIE5 III - 750W Bronze PCIe 5.1 ATX 3.1 PSU",
+      "price": 84.0,
+      "url": "https://www.ple.com.au/products/683067/msi-mag-a750bn-pcie5-iii-750w-bronze-pcie-51-atx-31-psu",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
     },
