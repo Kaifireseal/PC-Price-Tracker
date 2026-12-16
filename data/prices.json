@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-12-15T15:14:51.915200+00:00",
+  "generated_at": "2026-12-16T09:28:03.697406+00:00",
   "currency": "AUD",
   "parts": [
     {
       "part_key": "AMD Ryzen 5 5500",
       "category": "CPU",
       "subcategory": "AM4",
-      "best_price": 149.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/687958/amd-ryzen-5-5500f-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
-      "best_title": "AMD Ryzen 5 5500F 6 Core 12 Thread Up To 4.4GHz AM4 - With Wraith Stealth Cooler",
-      "best_stock_status": "in_stock",
+      "best_price": 135.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-5500-6-core-am4-4-20ghz-cpu-processor-with-wraith-stealth-cooler-100-100000457box-62861",
+      "best_title": "AMD Ryzen 5 5500 6 Core AM4 4.20GHz CPU Processor with Wraith Stealth Cooler (100-100000457BOX)",
+      "best_stock_status": "unknown",
       "best_stock_qty": null,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202402/thumb_img/AMD-CPU-AMD-Ryzen-5-5500GT-6-Core-AM4-4-40GHz-CPU-Processor-3.jpg",
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202205/thumb_img/62861_thumb_G_1651545458527.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 135.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-5500-6-core-am4-4-20ghz-cpu-processor-with-wraith-stealth-cooler-100-100000457box-62861",
+          "title": "AMD Ryzen 5 5500 6 Core AM4 4.20GHz CPU Processor with Wraith Stealth Cooler (100-100000457BOX)",
+          "stock_status": "unknown",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202205/thumb_img/62861_thumb_G_1651545458527.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 149.0,
@@ -22,15 +31,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
-        },
-        {
-          "retailer": "MSY",
-          "price": 189.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
-          "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
-          "stock_status": "unknown",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202402/thumb_img/AMD-CPU-AMD-Ryzen-5-5500GT-6-Core-AM4-4-40GHz-CPU-Processor-3.jpg"
         }
       ]
     },
@@ -506,22 +506,13 @@
       "category": "CPU",
       "subcategory": "AM5",
       "best_price": 929.0,
-      "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
-      "best_title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-      "best_stock_status": "in_stock",
-      "best_stock_qty": 78838,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg",
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/667601/amd-ryzen-9-9950x-16-core-32-thread-up-to-57ghz-am5-no-hsf-retail-box",
+      "best_title": "AMD Ryzen 9 9950X 16 Core 32 Thread Up To 5.7GHz AM5 - No HSF Retail Box",
+      "best_stock_status": "unknown",
+      "best_stock_qty": null,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg",
       "offers": [
-        {
-          "retailer": "MSY",
-          "price": 929.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
-          "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": 78838,
-          "image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg"
-        },
         {
           "retailer": "PLE Computers",
           "price": 929.0,
@@ -530,6 +521,15 @@
           "stock_status": "unknown",
           "stock_qty": null,
           "image_url": null
+        },
+        {
+          "retailer": "MSY",
+          "price": 1299.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
+          "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": 93636,
+          "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
         }
       ]
     },
@@ -789,23 +789,14 @@
       "part_key": "Lian Li O11 Dynamic EVO XL Full Tower Case",
       "category": "Case",
       "subcategory": "Full Tower",
-      "best_price": 335.0,
-      "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/lian-li-o11-dynamic-evo-xl-full-tower-tg-e-atx-case-black-pc-o11dexl-x-73261",
-      "best_title": "Lian Li O11 Dynamic EVO XL Full Tower TG E-ATX Case - Black (PC-O11DEXL-X)",
+      "best_price": 399.0,
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/661574/lian-li-o11-dynamic-evo-xl-full-tower-case-black",
+      "best_title": "Lian Li O11 Dynamic EVO XL - Full Tower Case (Black)",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
-      "best_image_url": "https://assets.msy.com.au/newsite/images/202310/thumb_img/Lian-Li-Cases-Lian-Li-O11-Dynamic-EVO-XL-Full-Tower-TG-E-ATX-Case-Black-7.jpg",
+      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
-        {
-          "retailer": "MSY",
-          "price": 335.0,
-          "url": "https://www.msy.com.au/product/lian-li-o11-dynamic-evo-xl-full-tower-tg-e-atx-case-black-pc-o11dexl-x-73261",
-          "title": "Lian Li O11 Dynamic EVO XL Full Tower TG E-ATX Case - Black (PC-O11DEXL-X)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202310/thumb_img/Lian-Li-Cases-Lian-Li-O11-Dynamic-EVO-XL-Full-Tower-TG-E-ATX-Case-Black-7.jpg"
-        },
         {
           "retailer": "PLE Computers",
           "price": 399.0,
@@ -821,51 +812,28 @@
       "part_key": "Lian Li Vision Compact Mid-Tower Case",
       "category": "Case",
       "subcategory": "Full Tower",
-      "best_price": 209.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/668225/lian-li-o11-vision-compact-mid-tower-atx-case-white",
-      "best_title": "Lian Li O11 Vision Compact - Mid Tower ATX Case (White)",
+      "best_price": 129.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/lian-li-a3-matx-tg-wood-panel-mini-tower-case-black-pc-a3x-wdg-91254",
+      "best_title": "Lian Li A3-mATX TG Wood Panel Mini Tower Case - Black (PC-A3X-WDG)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
+      "best_stock_qty": 91254,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Lian-Li-Cases-Lian-Li-A3-mATX-TG-Wood-Panel-Mini-Tower-Case-Black-PC-A3X-WDG-3.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 129.0,
+          "url": "https://www.msy.com.au/product/lian-li-a3-matx-tg-wood-panel-mini-tower-case-black-pc-a3x-wdg-91254",
+          "title": "Lian Li A3-mATX TG Wood Panel Mini Tower Case - Black (PC-A3X-WDG)",
+          "stock_status": "in_stock",
+          "stock_qty": 91254,
+          "image_url": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Lian-Li-Cases-Lian-Li-A3-mATX-TG-Wood-Panel-Mini-Tower-Case-Black-PC-A3X-WDG-3.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 209.0,
           "url": "https://www.ple.com.au/products/668225/lian-li-o11-vision-compact-mid-tower-atx-case-white",
           "title": "Lian Li O11 Vision Compact - Mid Tower ATX Case (White)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
-        },
-        {
-          "retailer": "MSY",
-          "price": 245.0,
-          "url": "https://www.msy.com.au/product/lian-li-o11-dynamic-evo-rgb-tg-mid-tower-e-atx-case-black-o11dergbx-75661",
-          "title": "Lian Li O11 Dynamic EVO RGB TG Mid-Tower E-ATX Case - Black (O11DERGBX)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202401/thumb_img/Lian-Li-Cases-Lian-Li-O11-Dynamic-EVO-RGB-TG-Mid-Tower-E-ATX-Case-Black-6.jpg"
-        }
-      ]
-    },
-    {
-      "part_key": "Cooler Master Elite 481 Wood M-ATX Case",
-      "category": "Case",
-      "subcategory": "Micro ATX",
-      "best_price": 89.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/679741/cooler-master-elite-481-wood-dual-chamber-micro-tower-case-black",
-      "best_title": "Cooler Master Elite 481 Wood Dual-Chamber Micro Tower Case (Black)",
-      "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
-      "offers": [
-        {
-          "retailer": "PLE Computers",
-          "price": 89.0,
-          "url": "https://www.ple.com.au/products/679741/cooler-master-elite-481-wood-dual-chamber-micro-tower-case-black",
-          "title": "Cooler Master Elite 481 Wood Dual-Chamber Micro Tower Case (Black)",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
@@ -1083,9 +1051,9 @@
         },
         {
           "retailer": "PLE Computers",
-          "price": 1779.0,
-          "url": "https://www.ple.com.au/products/672374/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7",
-          "title": "Gigabyte GeForce RTX 5070 Gaming OC 12GB GDDR7",
+          "price": 1899.0,
+          "url": "https://www.ple.com.au/products/673059/asus-geforce-rtx-5070-prime-oc-12gb-gddr7",
+          "title": "ASUS GeForce RTX 5070 Prime OC 12GB GDDR7",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
@@ -1141,7 +1109,7 @@
           "price": 3559.0,
           "url": "https://www.ple.com.au/products/672372/gigabyte-geforce-rtx-5080-gaming-oc-16gb-gddr7",
           "title": "Gigabyte GeForce RTX 5080 Gaming OC 16GB GDDR7",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         }
@@ -1477,9 +1445,9 @@
         },
         {
           "retailer": "PLE Computers",
-          "price": 369.0,
-          "url": "https://www.ple.com.au/products/679545/msi-b850-gaming-plus-wifi-pz-am5-atx-desktop-motherboard",
-          "title": "MSI B850 Gaming Plus WiFi PZ AM5 ATX Desktop Motherboard",
+          "price": 299.0,
+          "url": "https://www.ple.com.au/products/677094/msi-b850m-gaming-plus-wifi-am5-matx-desktop-motherboard",
+          "title": "MSI B850M Gaming Plus WiFi AM5 mATX Desktop Motherboard",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2317819-bo-2317810-gigabyte-intel-bonus-game-thumbnail-150x50.png?auto=format&fit=max&w=300&h=104"
@@ -1495,7 +1463,7 @@
       "best_url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "best_title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
+      "best_stock_qty": 65571,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202210/thumb_img/AMD-AM5-MSI-MAG-B650-Tomahawk-WiFi-AM5-ATX-Motherboard-5.jpg",
       "offers": [
         {
@@ -1504,7 +1472,7 @@
           "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
           "title": "MSI MAG B650 Tomahawk WiFi AM5 ATX Motherboard (MAG B650 TOMAHAWK WIFI)",
           "stock_status": "in_stock",
-          "stock_qty": null,
+          "stock_qty": 65571,
           "image_url": "https://assets.msy.com.au/newsite/images/202210/thumb_img/AMD-AM5-MSI-MAG-B650-Tomahawk-WiFi-AM5-ATX-Motherboard-5.jpg"
         }
       ]
@@ -1559,20 +1527,20 @@
       "part_key": "Asus TUF Gaming B860-Plus WiFi",
       "category": "Motherboard",
       "subcategory": "LGA1851",
-      "best_price": 206.0,
+      "best_price": 229.0,
       "best_retailer": "MSY",
       "best_url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
       "best_title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-      "best_stock_status": "unknown",
+      "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg",
       "offers": [
         {
           "retailer": "MSY",
-          "price": 206.0,
+          "price": 229.0,
           "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
           "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-          "stock_status": "unknown",
+          "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
         },
@@ -1596,7 +1564,7 @@
       "best_url": "https://www.msy.com.au/product/gigabyte-b860m-eagle-wifi6-lga-1851-matx-motherboard-b860m-eagle-wifi6-90058",
       "best_title": "Gigabyte B860M EAGLE WIFI6 LGA 1851 mATX Motherboard (B860M EAGLE WIFI6)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": 90058,
+      "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Intel-LGA-1851-Gigabyte-B860M-EAGLE-WIFI6-LGA-1851-micro-ATX-Motherboard-B860M-EAGLE-WIFI6-6.jpg",
       "offers": [
         {
@@ -1605,7 +1573,7 @@
           "url": "https://www.msy.com.au/product/gigabyte-b860m-eagle-wifi6-lga-1851-matx-motherboard-b860m-eagle-wifi6-90058",
           "title": "Gigabyte B860M EAGLE WIFI6 LGA 1851 mATX Motherboard (B860M EAGLE WIFI6)",
           "stock_status": "in_stock",
-          "stock_qty": 90058,
+          "stock_qty": null,
           "image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Intel-LGA-1851-Gigabyte-B860M-EAGLE-WIFI6-LGA-1851-micro-ATX-Motherboard-B860M-EAGLE-WIFI6-6.jpg"
         },
         {
@@ -1650,7 +1618,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/661838/msi-mag-a650bn-650w-bronze-atx-psu",
       "best_title": "MSI MAG A650BN - 650W Bronze ATX PSU",
-      "best_stock_status": "in_stock",
+      "best_stock_status": "unknown",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
@@ -1659,7 +1627,7 @@
           "price": 75.0,
           "url": "https://www.ple.com.au/products/661838/msi-mag-a650bn-650w-bronze-atx-psu",
           "title": "MSI MAG A650BN - 650W Bronze ATX PSU",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
         }
@@ -1806,6 +1774,29 @@
           "price": 189.0,
           "url": "https://www.ple.com.au/products/689371/seasonic-g12-gm-850-850w-gold-atx-modular-psu",
           "title": "Seasonic G12 GM-850 850W Gold ATX Modular PSU",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
+        }
+      ]
+    },
+    {
+      "part_key": "Adata 16GB (2x8GB) DDR4 3200 XPG",
+      "category": "RAM",
+      "subcategory": "DDR4",
+      "best_price": 229.0,
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
+      "best_title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
+      "best_stock_status": "in_stock",
+      "best_stock_qty": null,
+      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
+      "offers": [
+        {
+          "retailer": "PLE Computers",
+          "price": 229.0,
+          "url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
+          "title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
@@ -2210,14 +2201,23 @@
       "part_key": "Kingston NV3 500GB NVMe SSD",
       "category": "SSD",
       "subcategory": "500GB",
-      "best_price": 149.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/668615/kingston-nv3-pcie-gen4-nvme-m2-ssd-500gb",
-      "best_title": "Kingston NV3 PCIe Gen4 NVMe M.2 SSD - 500GB",
+      "best_price": 109.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/kingston-500gb-nv3-pcie-gen4-m-2-2280-nvme-ssd-snv3s-500g-80980",
+      "best_title": "Kingston 500GB NV3 PCIe Gen4 M.2 2280 NVMe SSD (SNV3S/500G)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
+      "best_stock_qty": 80980,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202412/thumb_img/SSD-Hard-Drives-Kingston-500GB-NV3-PCIe-Gen4-M-2-2280-NVMe-SSD-SNV3S-500G-2.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 109.0,
+          "url": "https://www.msy.com.au/product/kingston-500gb-nv3-pcie-gen4-m-2-2280-nvme-ssd-snv3s-500g-80980",
+          "title": "Kingston 500GB NV3 PCIe Gen4 M.2 2280 NVMe SSD (SNV3S/500G)",
+          "stock_status": "in_stock",
+          "stock_qty": 80980,
+          "image_url": "https://assets.msy.com.au/newsite/images/202412/thumb_img/SSD-Hard-Drives-Kingston-500GB-NV3-PCIe-Gen4-M-2-2280-NVMe-SSD-SNV3S-500G-2.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 149.0,
@@ -2226,15 +2226,6 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
-        },
-        {
-          "retailer": "MSY",
-          "price": 168.0,
-          "url": "https://www.msy.com.au/product/kingston-500gb-nv3-pcie-gen4-m-2-2280-nvme-ssd-snv3s-500g-80980",
-          "title": "Kingston 500GB NV3 PCIe Gen4 M.2 2280 NVMe SSD (SNV3S/500G)",
-          "stock_status": "in_stock",
-          "stock_qty": 80980,
-          "image_url": "https://assets.msy.com.au/newsite/images/202412/thumb_img/SSD-Hard-Drives-Kingston-500GB-NV3-PCIe-Gen4-M-2-2280-NVMe-SSD-SNV3S-500G-2.jpg"
         }
       ]
     }
@@ -2330,13 +2321,13 @@
       "category": "CPU",
       "subcategory": "AM4",
       "retailer": "MSY",
-      "title": "AMD Ryzen 5 5500GT 6 Core AM4 4.40GHz CPU Processor (100-100001489BOX)",
-      "price": 189.0,
-      "url": "https://www.msy.com.au/product/amd-ryzen-5-5500gt-6-core-am4-4-40ghz-cpu-processor-100-100001489box-75737",
+      "title": "AMD Ryzen 5 5500 6 Core AM4 4.20GHz CPU Processor with Wraith Stealth Cooler (100-100000457BOX)",
+      "price": 135.0,
+      "url": "https://www.msy.com.au/product/amd-ryzen-5-5500-6-core-am4-4-20ghz-cpu-processor-with-wraith-stealth-cooler-100-100000457box-62861",
       "status": "OK",
       "stock_status": "unknown",
       "stock_qty": null,
-      "image_url": "https://assets.msy.com.au/newsite/images/202402/thumb_img/AMD-CPU-AMD-Ryzen-5-5500GT-6-Core-AM4-4-40GHz-CPU-Processor-3.jpg"
+      "image_url": "https://assets.msy.com.au/newsite/images/202205/thumb_img/62861_thumb_G_1651545458527.jpg"
     },
     {
       "part_key": "AMD Ryzen 5 5500",
@@ -2910,13 +2901,13 @@
       "category": "CPU",
       "subcategory": "AM5",
       "retailer": "MSY",
-      "title": "AMD Ryzen 9 9950X 16-Core AM5 5.7 GHz CPU Processor (100-100001277WOF)",
-      "price": 929.0,
-      "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x-16-core-am5-5-7-ghz-cpu-processor-100-100001277wof-78838",
+      "title": "AMD Ryzen 9 9950X3D2 16 Core 5.6GHz AM5 Dual Edition Desktop CPU Processor (100-100001978WOF)",
+      "price": 1299.0,
+      "url": "https://www.msy.com.au/product/amd-ryzen-9-9950x3d2-16-core-5-6ghz-am5-dual-edition-desktop-cpu-processor-100-100001978wof-93636",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": 78838,
-      "image_url": "https://assets.msy.com.au/newsite/images/202408/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X-16-Core-AM5-5-7-GHz-CPU-Processor-100-100001277WOF-1.jpg"
+      "stock_qty": 93636,
+      "image_url": "https://assets.msy.com.au/newsite/images/202604/thumb_img/AMD-CPU-AMD-Ryzen-9-9950X3D2-16-Core-5-6GHz-AM5-Dual-Edition-Desktop-CPU-Processor-100-100001978WOF-3.jpg"
     },
     {
       "part_key": "AMD Ryzen 9 9950X",
@@ -3461,9 +3452,9 @@
       "category": "GPU",
       "subcategory": "RTX 50-series",
       "retailer": "PLE Computers",
-      "title": "Gigabyte GeForce RTX 5070 Gaming OC 12GB GDDR7",
-      "price": 1779.0,
-      "url": "https://www.ple.com.au/products/672374/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7",
+      "title": "ASUS GeForce RTX 5070 Prime OC 12GB GDDR7",
+      "price": 1899.0,
+      "url": "https://www.ple.com.au/products/673059/asus-geforce-rtx-5070-prime-oc-12gb-gddr7",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
@@ -3540,7 +3531,7 @@
       "price": 3559.0,
       "url": "https://www.ple.com.au/products/672372/gigabyte-geforce-rtx-5080-gaming-oc-16gb-gddr7",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -4058,12 +4049,13 @@
       "category": "RAM",
       "subcategory": "DDR4",
       "retailer": "PLE Computers",
-      "title": null,
-      "price": null,
-      "url": null,
-      "status": "NO_MATCH",
-      "stock_status": null,
-      "stock_qty": null
+      "title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
+      "price": 229.0,
+      "url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
+      "status": "OK",
+      "stock_status": "in_stock",
+      "stock_qty": null,
+      "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
     },
     {
       "part_key": "G.Skill Ripjaws V 32GB (2x16GB) DDR4 3600",
@@ -4562,7 +4554,7 @@
       "subcategory": "500GB",
       "retailer": "MSY",
       "title": "Kingston 500GB NV3 PCIe Gen4 M.2 2280 NVMe SSD (SNV3S/500G)",
-      "price": 168.0,
+      "price": 109.0,
       "url": "https://www.msy.com.au/product/kingston-500gb-nv3-pcie-gen4-m-2-2280-nvme-ssd-snv3s-500g-80980",
       "status": "OK",
       "stock_status": "in_stock",
@@ -4936,7 +4928,7 @@
       "url": "https://www.msy.com.au/product/msi-mag-b650-tomahawk-wifi-am5-atx-motherboard-mag-b650-tomahawk-wifi-65571",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": null,
+      "stock_qty": 65571,
       "image_url": "https://assets.msy.com.au/newsite/images/202210/thumb_img/AMD-AM5-MSI-MAG-B650-Tomahawk-WiFi-AM5-ATX-Motherboard-5.jpg"
     },
     {
@@ -5018,9 +5010,9 @@
       "category": "Motherboard",
       "subcategory": "AM5",
       "retailer": "PLE Computers",
-      "title": "MSI B850 Gaming Plus WiFi PZ AM5 ATX Desktop Motherboard",
-      "price": 369.0,
-      "url": "https://www.ple.com.au/products/679545/msi-b850-gaming-plus-wifi-pz-am5-atx-desktop-motherboard",
+      "title": "MSI B850M Gaming Plus WiFi AM5 mATX Desktop Motherboard",
+      "price": 299.0,
+      "url": "https://www.ple.com.au/products/677094/msi-b850m-gaming-plus-wifi-am5-matx-desktop-motherboard",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
@@ -5195,7 +5187,7 @@
       "url": "https://www.msy.com.au/product/gigabyte-b860m-eagle-wifi6-lga-1851-matx-motherboard-b860m-eagle-wifi6-90058",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": 90058,
+      "stock_qty": null,
       "image_url": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Intel-LGA-1851-Gigabyte-B860M-EAGLE-WIFI6-LGA-1851-micro-ATX-Motherboard-B860M-EAGLE-WIFI6-6.jpg"
     },
     {
@@ -5229,10 +5221,10 @@
       "subcategory": "LGA1851",
       "retailer": "MSY",
       "title": "Asus TUF Gaming B860M-PLUS WIFI LGA 1851 mATX Motherboard (TUF GAMING B860M-PLUS WIFI)",
-      "price": 206.0,
+      "price": 229.0,
       "url": "https://www.msy.com.au/product/asus-tuf-gaming-b860m-plus-wifi-lga-1851-matx-motherboard-tuf-gaming-b860m-plus-wifi-81991",
       "status": "OK",
-      "stock_status": "unknown",
+      "stock_status": "in_stock",
       "stock_qty": null,
       "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Intel-LGA-1851-Asus-TUF-Gaming-B860M-PLUS-WIFI-LGA-1851-mATX-Motherboard-TUF-GAMING-B860M-PLUS-WIFI-4.jpg"
     },
@@ -5610,7 +5602,7 @@
       "price": 75.0,
       "url": "https://www.ple.com.au/products/661838/msi-mag-a650bn-650w-bronze-atx-psu",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
     },
@@ -5963,13 +5955,12 @@
       "category": "Case",
       "subcategory": "Full Tower",
       "retailer": "MSY",
-      "title": "Lian Li O11 Dynamic EVO XL Full Tower TG E-ATX Case - Black (PC-O11DEXL-X)",
-      "price": 335.0,
-      "url": "https://www.msy.com.au/product/lian-li-o11-dynamic-evo-xl-full-tower-tg-e-atx-case-black-pc-o11dexl-x-73261",
-      "status": "OK",
-      "stock_status": "in_stock",
-      "stock_qty": null,
-      "image_url": "https://assets.msy.com.au/newsite/images/202310/thumb_img/Lian-Li-Cases-Lian-Li-O11-Dynamic-EVO-XL-Full-Tower-TG-E-ATX-Case-Black-7.jpg"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     },
     {
       "part_key": "Lian Li O11 Dynamic EVO XL Full Tower Case",
@@ -6001,13 +5992,13 @@
       "category": "Case",
       "subcategory": "Full Tower",
       "retailer": "MSY",
-      "title": "Lian Li O11 Dynamic EVO RGB TG Mid-Tower E-ATX Case - Black (O11DERGBX)",
-      "price": 245.0,
-      "url": "https://www.msy.com.au/product/lian-li-o11-dynamic-evo-rgb-tg-mid-tower-e-atx-case-black-o11dergbx-75661",
+      "title": "Lian Li A3-mATX TG Wood Panel Mini Tower Case - Black (PC-A3X-WDG)",
+      "price": 129.0,
+      "url": "https://www.msy.com.au/product/lian-li-a3-matx-tg-wood-panel-mini-tower-case-black-pc-a3x-wdg-91254",
       "status": "OK",
       "stock_status": "in_stock",
-      "stock_qty": null,
-      "image_url": "https://assets.msy.com.au/newsite/images/202401/thumb_img/Lian-Li-Cases-Lian-Li-O11-Dynamic-EVO-RGB-TG-Mid-Tower-E-ATX-Case-Black-6.jpg"
+      "stock_qty": 91254,
+      "image_url": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Lian-Li-Cases-Lian-Li-A3-mATX-TG-Wood-Panel-Mini-Tower-Case-Black-PC-A3X-WDG-3.jpg"
     },
     {
       "part_key": "Lian Li Vision Compact Mid-Tower Case",
@@ -6196,13 +6187,12 @@
       "category": "Case",
       "subcategory": "Micro ATX",
       "retailer": "PLE Computers",
-      "title": "Cooler Master Elite 481 Wood Dual-Chamber Micro Tower Case (Black)",
-      "price": 89.0,
-      "url": "https://www.ple.com.au/products/679741/cooler-master-elite-481-wood-dual-chamber-micro-tower-case-black",
-      "status": "OK",
-      "stock_status": "in_stock",
-      "stock_qty": null,
-      "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
+      "title": null,
+      "price": null,
+      "url": null,
+      "status": "NO_MATCH",
+      "stock_status": null,
+      "stock_qty": null
     }
   ]
 }
