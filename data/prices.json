@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:09:04.933372+00:00",
+  "generated_at": "2026-12-20T23:29:03.170936+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -106,7 +106,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
       "best_title": "AMD Ryzen 7 5700X 8 Core 16 Thread Up To 4.6Ghz AM4 - No HSF Retail Box",
-      "best_stock_status": "in_stock",
+      "best_stock_status": "unknown",
       "best_stock_qty": null,
       "best_image_url": null,
       "offers": [
@@ -115,7 +115,7 @@
           "price": 224.0,
           "url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
           "title": "AMD Ryzen 7 5700X 8 Core 16 Thread Up To 4.6Ghz AM4 - No HSF Retail Box",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": null
         }
@@ -308,23 +308,14 @@
       "part_key": "AMD Ryzen 5 9600X",
       "category": "CPU",
       "subcategory": "AM5",
-      "best_price": 298.0,
-      "best_retailer": "MSY",
-      "best_url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
-      "best_title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
+      "best_price": 309.0,
+      "best_retailer": "PLE Computers",
+      "best_url": "https://www.ple.com.au/products/667598/amd-ryzen-5-9600x-6-core-12-thread-up-to-54ghz-am5-no-hsf-retail-box",
+      "best_title": "AMD Ryzen 5 9600X 6 Core 12 Thread Up To 5.4GHz AM5 - No HSF Retail Box",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg",
       "offers": [
-        {
-          "retailer": "MSY",
-          "price": 298.0,
-          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
-          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-          "stock_status": "in_stock",
-          "stock_qty": null,
-          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
-        },
         {
           "retailer": "PLE Computers",
           "price": 309.0,
@@ -333,6 +324,15 @@
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": null
+        },
+        {
+          "retailer": "MSY",
+          "price": 339.0,
+          "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
+          "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
+          "stock_status": "in_stock",
+          "stock_qty": null,
+          "image_url": "https://assets.msy.com.au/newsite/images/202407/thumb_img/AMD-CPU-AMD-Ryzen-5-9600X-6-Core-AM5-5-40GHz-CPU-Processor-100-100001405WOF-1.jpg"
         }
       ]
     },
@@ -1260,7 +1260,7 @@
       "best_retailer": "PLE Computers",
       "best_url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
       "best_title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12GB GDDR6",
-      "best_stock_status": "in_stock",
+      "best_stock_status": "unknown",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104",
       "offers": [
@@ -1269,7 +1269,7 @@
           "price": 949.0,
           "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
           "title": "Gigabyte Radeon RX 9070 GRE Gaming OC 12GB GDDR6",
-          "stock_status": "in_stock",
+          "stock_status": "unknown",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
         },
@@ -1788,19 +1788,19 @@
       "part_key": "Adata 16GB (2x8GB) DDR4 3200 XPG",
       "category": "RAM",
       "subcategory": "DDR4",
-      "best_price": 229.0,
+      "best_price": 199.0,
       "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
-      "best_title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
+      "best_url": "https://www.ple.com.au/products/661095/adata-xpg-spectrix-d35g-rgb-16gb-kit-2x8gb-ddr4-3200-c16",
+      "best_title": "ADATA XPG Spectrix D35G RGB 16GB Kit (2x8GB) DDR4-3200 C16",
       "best_stock_status": "in_stock",
       "best_stock_qty": null,
       "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
       "offers": [
         {
           "retailer": "PLE Computers",
-          "price": 229.0,
-          "url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
-          "title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
+          "price": 199.0,
+          "url": "https://www.ple.com.au/products/661095/adata-xpg-spectrix-d35g-rgb-16gb-kit-2x8gb-ddr4-3200-c16",
+          "title": "ADATA XPG Spectrix D35G RGB 16GB Kit (2x8GB) DDR4-3200 C16",
           "stock_status": "in_stock",
           "stock_qty": null,
           "image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max"
@@ -2477,7 +2477,7 @@
       "price": 224.0,
       "url": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": null
     },
@@ -2702,7 +2702,7 @@
       "subcategory": "AM5",
       "retailer": "MSY",
       "title": "AMD Ryzen 5 9600X 6 Core AM5 5.40GHz CPU Processor (100-100001405WOF)",
-      "price": 298.0,
+      "price": 339.0,
       "url": "https://www.msy.com.au/product/amd-ryzen-5-9600x-6-core-am5-5-40ghz-cpu-processor-100-100001405wof-78588",
       "status": "OK",
       "stock_status": "in_stock",
@@ -3855,7 +3855,7 @@
       "price": 949.0,
       "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
       "status": "OK",
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "stock_qty": null,
       "image_url": "https://plecom.imgix.net/bo-2281275-bo-2281266-intel-bonus-games-transparent-150x50.png?auto=format&fit=max&w=300&h=104"
     },
@@ -4076,9 +4076,9 @@
       "category": "RAM",
       "subcategory": "DDR4",
       "retailer": "PLE Computers",
-      "title": "ADATA XPG Gammix D35 16GB Kit (2x8GB) DDR4-3200 C16",
-      "price": 229.0,
-      "url": "https://www.ple.com.au/products/661103/adata-xpg-gammix-d35-16gb-kit-2x8gb-ddr4-3200-c16",
+      "title": "ADATA XPG Spectrix D35G RGB 16GB Kit (2x8GB) DDR4-3200 C16",
+      "price": 199.0,
+      "url": "https://www.ple.com.au/products/661095/adata-xpg-spectrix-d35g-rgb-16gb-kit-2x8gb-ddr4-3200-c16",
       "status": "OK",
       "stock_status": "in_stock",
       "stock_qty": null,
