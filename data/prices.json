@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:47:49.056081+00:00",
+  "generated_at": "2026-12-27T23:50:52.100246+00:00",
   "currency": "AUD",
   "parts": [
     {
@@ -254,7 +254,7 @@
         },
         {
           "retailer": "PLE Computers",
-          "price": 309.0,
+          "price": 319.0,
           "url": "https://www.ple.com.au/products/654581/amd-ryzen-5-7600x-6-core-12-thread-up-to-53ghz-am5-no-hsf-retail-box",
           "title": "AMD Ryzen 5 7600X 6 Core 12 Thread Up To 5.3GHz AM5 - No HSF Retail Box",
           "stock_status": "in_stock",
@@ -867,14 +867,23 @@
       "part_key": "Corsair Frame 4000D Mid Tower ATX Case",
       "category": "Case",
       "subcategory": "Mid Tower",
-      "best_price": 165.0,
-      "best_retailer": "PLE Computers",
-      "best_url": "https://www.ple.com.au/products/672031/corsair-frame-4000d-rs-mid-tower-case-black",
-      "best_title": "Corsair Frame 4000D RS Mid Tower Case (Black)",
+      "best_price": 129.0,
+      "best_retailer": "MSY",
+      "best_url": "https://www.msy.com.au/product/corsair-frame-4000d-tg-mid-tower-modular-e-atx-case-white-cc-9011291-ww-82003",
+      "best_title": "Corsair Frame 4000D TG Mid-Tower Modular E-ATX Case - White (CC-9011291-WW)",
       "best_stock_status": "in_stock",
-      "best_stock_qty": null,
-      "best_image_url": "https://plecom.imgix.net/bo-1695347-472721-light.png?auto=format&w=96&h=96&fit=max",
+      "best_stock_qty": 82003,
+      "best_image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Corsair-Cases-Corsair-Frame-4000D-TG-Mid-Tower-Modular-E-ATX-Case-White-CC-9011291-WW-4.jpg",
       "offers": [
+        {
+          "retailer": "MSY",
+          "price": 129.0,
+          "url": "https://www.msy.com.au/product/corsair-frame-4000d-tg-mid-tower-modular-e-atx-case-white-cc-9011291-ww-82003",
+          "title": "Corsair Frame 4000D TG Mid-Tower Modular E-ATX Case - White (CC-9011291-WW)",
+          "stock_status": "in_stock",
+          "stock_qty": 82003,
+          "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Corsair-Cases-Corsair-Frame-4000D-TG-Mid-Tower-Modular-E-ATX-Case-White-CC-9011291-WW-4.jpg"
+        },
         {
           "retailer": "PLE Computers",
           "price": 165.0,
@@ -2620,7 +2629,7 @@
       "subcategory": "AM5",
       "retailer": "PLE Computers",
       "title": "AMD Ryzen 5 7600X 6 Core 12 Thread Up To 5.3GHz AM5 - No HSF Retail Box",
-      "price": 309.0,
+      "price": 319.0,
       "url": "https://www.ple.com.au/products/654581/amd-ryzen-5-7600x-6-core-12-thread-up-to-53ghz-am5-no-hsf-retail-box",
       "status": "OK",
       "stock_status": "in_stock",
@@ -5891,12 +5900,13 @@
       "category": "Case",
       "subcategory": "Mid Tower",
       "retailer": "MSY",
-      "title": null,
-      "price": null,
-      "url": null,
-      "status": "NO_MATCH",
-      "stock_status": null,
-      "stock_qty": null
+      "title": "Corsair Frame 4000D TG Mid-Tower Modular E-ATX Case - White (CC-9011291-WW)",
+      "price": 129.0,
+      "url": "https://www.msy.com.au/product/corsair-frame-4000d-tg-mid-tower-modular-e-atx-case-white-cc-9011291-ww-82003",
+      "status": "OK",
+      "stock_status": "in_stock",
+      "stock_qty": 82003,
+      "image_url": "https://assets.msy.com.au/newsite/images/202503/thumb_img/Corsair-Cases-Corsair-Frame-4000D-TG-Mid-Tower-Modular-E-ATX-Case-White-CC-9011291-WW-4.jpg"
     },
     {
       "part_key": "Corsair Frame 4000D Mid Tower ATX Case",
